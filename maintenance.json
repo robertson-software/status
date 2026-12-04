@@ -1,10 +1,6 @@
 {
-  "status": "maintenance",
-  "messageKey": "planned",
-  "message": "We are performing planned maintenance.",
-  "messageLang": "en",
-  "expectedBackAt": "2026-12-04T06:24:40.446Z",
-  "updatedAt": "2026-12-04T06:09:40.447Z",
+  "status": "up",
+  "updatedAt": "2026-12-04T06:46:22.729Z",
   "minContract": {
     "goalito": 1
   }
